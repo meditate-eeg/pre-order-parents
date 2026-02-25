@@ -35,11 +35,11 @@
             --color-text-light: #5a6c7d;
             --color-bg: #F8F9FA;
             --color-white: #FFFFFF;
-            --spacing-xs: 0.35rem;
-            --spacing-sm: 0.5rem;
-            --spacing-md: 0.85rem;
-            --spacing-lg: 1.25rem;
-            --spacing-xl: 2rem;
+            --spacing-xs: 0.3rem;
+            --spacing-sm: 0.4rem;
+            --spacing-md: 0.7rem;
+            --spacing-lg: 1rem;
+            --spacing-xl: 1.5rem;
             --border-radius: 16px;
             --shadow: 0 2px 8px rgba(74, 144, 226, 0.1);
             --shadow-lg: 0 8px 24px rgba(74, 144, 226, 0.15);
@@ -86,14 +86,14 @@
         /* ===== BUTTONS ===== */
         .btn {
             display: inline-block;
-            padding: 1rem 2rem;
+            padding: 0.85rem 1.5rem;
             border-radius: var(--border-radius);
             font-weight: 600;
             text-decoration: none;
             transition: all 0.25s ease;
             border: none;
             cursor: pointer;
-            font-size: 1rem;
+            font-size: 0.95rem;
             text-align: center;
             width: 100%;
         }
@@ -129,24 +129,26 @@
         }
 
         section {
-            padding: var(--spacing-xl) 0;
+            padding: var(--spacing-lg) 0;
         }
 
         /* ===== HERO SECTION ===== */
         .hero {
             background: linear-gradient(180deg, #E8F4FD 0%, #FFFFFF 100%);
-            padding: var(--spacing-xl) 0;
+            padding: var(--spacing-md) 0 var(--spacing-lg);
             position: relative;
             overflow: hidden;
-            min-height: 100vh;
-            display: flex;
-            align-items: center;
+            min-height: auto;
+        }
+
+        .hero-content {
+            text-align: center;
         }
 
         .hero-image {
             width: 100%;
-            max-width: 400px;
-            margin: 0 auto var(--spacing-lg);
+            max-width: 240px;
+            margin: 0 auto var(--spacing-sm);
             position: relative;
         }
 
@@ -157,35 +159,28 @@
             box-shadow: var(--shadow-lg);
         }
 
-        .hero-content {
-            text-align: center;
-        }
-
         .hero h1 {
             color: var(--color-text);
-            font-size: 2rem;
-            margin-bottom: var(--spacing-md);
+            font-size: 1.6rem;
+            margin-bottom: var(--spacing-xs);
+            line-height: 1.3;
         }
 
         .hero-subtitle {
             color: var(--color-text-light);
-            font-size: 1.1rem;
-            margin-bottom: var(--spacing-lg);
-            line-height: 1.6;
+            font-size: 1rem;
+            margin-bottom: var(--spacing-sm);
+            line-height: 1.5;
         }
 
         /* Індикатор скролу */
         .scroll-indicator {
-            position: absolute;
-            bottom: 1.5rem;
-            left: 50%;
-            transform: translateX(-50%);
-            z-index: 2;
             display: flex;
             align-items: center;
             justify-content: center;
             width: 44px;
             height: 44px;
+            margin: var(--spacing-lg) auto 0;
             background: rgba(255, 255, 255, 0.95);
             border-radius: 50%;
             color: var(--color-primary-dark);
@@ -202,8 +197,8 @@
             height: 22px;
         }
         @keyframes scrollBounce {
-            0%, 100% { transform: translateX(-50%) translateY(0); }
-            50% { transform: translateX(-50%) translateY(5px); }
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(5px); }
         }
 
         /* ===== PROBLEM SECTION ===== */
@@ -214,15 +209,15 @@
         .problem-items {
             display: flex;
             flex-direction: column;
-            gap: var(--spacing-md);
-            margin: var(--spacing-lg) 0;
+            gap: var(--spacing-sm);
+            margin: var(--spacing-md) 0;
         }
 
         .problem-item {
             display: flex;
             align-items: start;
-            gap: var(--spacing-md);
-            padding: var(--spacing-md);
+            gap: var(--spacing-sm);
+            padding: var(--spacing-sm);
             background-color: #FFF5F5;
             border-radius: var(--border-radius);
             border-left: 4px solid #FF6B35;
@@ -247,15 +242,16 @@
         .steps {
             display: flex;
             flex-direction: column;
-            gap: var(--spacing-lg);
-            margin-top: var(--spacing-lg);
+            gap: var(--spacing-md);
+            margin-top: var(--spacing-md);
         }
 
         .step {
             background-color: var(--color-white);
-            padding: var(--spacing-lg);
+            padding: var(--spacing-md);
             border-radius: var(--border-radius);
             box-shadow: var(--shadow);
+            text-align: center;
         }
 
         .step-number {
@@ -269,7 +265,15 @@
             border-radius: 50%;
             font-size: 1.25rem;
             font-weight: 700;
-            margin-bottom: var(--spacing-md);
+            margin: 0 auto var(--spacing-md);
+        }
+
+        .step h3 {
+            text-align: center;
+        }
+
+        .step p {
+            text-align: center;
         }
 
         /* ===== TRUST SECTION ===== */
@@ -280,15 +284,15 @@
         .trust-items {
             display: flex;
             flex-direction: column;
-            gap: var(--spacing-md);
-            margin-top: var(--spacing-lg);
+            gap: var(--spacing-sm);
+            margin-top: var(--spacing-md);
         }
 
         .trust-item {
             display: flex;
             align-items: start;
-            gap: var(--spacing-md);
-            padding: var(--spacing-md);
+            gap: var(--spacing-sm);
+            padding: var(--spacing-sm);
         }
 
         .trust-icon {
@@ -301,7 +305,7 @@
         .cta {
             background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-dark) 100%);
             color: var(--color-white);
-            padding: var(--spacing-xl) 0;
+            padding: var(--spacing-lg) 0;
         }
 
         .cta h2,
@@ -311,7 +315,7 @@
 
         .benefits-list {
             list-style: none;
-            margin: var(--spacing-lg) 0;
+            margin: var(--spacing-md) 0;
         }
 
         .benefits-list li {
@@ -391,7 +395,7 @@
         /* ===== FOOTER ===== */
         .footer {
             background-color: var(--color-bg);
-            padding: var(--spacing-xl) 0;
+            padding: var(--spacing-lg) 0;
             text-align: center;
         }
 
@@ -448,13 +452,13 @@
                 <h1>Вашій дитині стане легше вчитися та зосереджуватися</h1>
                 <p class="hero-subtitle">Ігровий тренажер уваги, що відчуває стан мозку та допомагає дитині опанувати фокус.</p>
                 <a href="#waitlist" class="btn btn-primary">Хочу дізнатися про запуск</a>
+                <a href="#problem" class="scroll-indicator" aria-label="Прокрутити вниз">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                        <path d="M12 5v14M19 12l-7 7-7-7"/>
+                    </svg>
+                </a>
             </div>
         </div>
-        <a href="#problem" class="scroll-indicator" aria-label="Прокрутити вниз">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-                <path d="M12 5v14M19 12l-7 7-7-7"/>
-            </svg>
-        </a>
     </section>
 
     <!-- Problem Section -->
@@ -475,7 +479,7 @@
                     <p class="problem-text">Важко всидіти на місці та завершити справу</p>
                 </div>
             </div>
-            <p style="text-align: center; margin-top: var(--spacing-lg); color: var(--color-text); font-size: 1.05rem;">
+            <p style="text-align: center; margin-top: var(--spacing-md); color: var(--color-text); font-size: 1rem;">
                 Ми знаємо, як це виснажує і вас, і дитину. Тому ми створили рішення, яке працює з причиною, а не з симптомами.
             </p>
         </div>
@@ -484,7 +488,7 @@
     <!-- How It Works -->
     <section class="how-it-works" id="how-it-works">
         <div class="container">
-            <h2 style="text-align: center;">Тренуємо мозок <br>як м'язи. <br>У формі гри</h2>
+            <h2 style="text-align: center;">Тренуй мозок як м'язи. <br>У формі гри</h2>
             <div class="steps">
                 <div class="step">
                     <div class="step-number">1</div>
@@ -502,7 +506,7 @@
                     <p>Якщо дитина відволіклася — гра сповільнюється. Так мозок вчиться досягати мети через концентрацію.</p>
                 </div>
             </div>
-            <p style="text-align: center; margin-top: var(--spacing-lg); padding: var(--spacing-md); background-color: var(--color-white); border-radius: var(--border-radius); box-shadow: var(--shadow);">
+            <p style="text-align: center; margin-top: var(--spacing-md); padding: var(--spacing-sm); background-color: var(--color-white); border-radius: var(--border-radius); box-shadow: var(--shadow);">
                 <strong>15 хвилин гри на день</strong> — і навички фокусу переносяться на навчання в школі.
             </p>
         </div>
@@ -533,15 +537,15 @@
     <section class="cta" id="waitlist">
         <div class="container">
             <h2 style="text-align: center;">Станьте частиною першої групи тестувальників</h2>
-            <p style="text-align: center; margin-bottom: var(--spacing-lg); font-size: 1.05rem;">
-                Ми зараз на етапі фінального запуску. Батьки, які приєднаються до нас сьогодні, отримають:
+            <p style="text-align: center; margin-bottom: var(--spacing-md); font-size: 1rem;">
+                Ми зараз на етапі фінального запуску. Батьки, які приєднаються, отримають:
             </p>
             <ul class="benefits-list">
-                <li><strong>40% знижки</strong> на перший пристрій</li>
+                <li><strong>40% знижки</strong> на гарнітуру</li>
                 <li>Доступ до закритої бета-версії ігрового додатка</li>
                 <li>Можливість вплинути на розвиток продукту</li>
             </ul>
-            <form id="waitlistForm" action="https://formsubmit.co/c1d72d56b4c84fba98998cdeb428e3f2" method="POST" onsubmit="handleWaitlistSubmit(event)" style="margin-top: var(--spacing-lg);">
+            <form id="waitlistForm" action="https://formsubmit.co/c1d72d56b4c84fba98998cdeb428e3f2" method="POST" onsubmit="handleWaitlistSubmit(event)" style="margin-top: var(--spacing-md);">
                 <!-- Honeypot -->
                 <input type="text" name="_honeypot" class="honeypot" tabindex="-1" autocomplete="off">
                 
