@@ -33,7 +33,9 @@
             --color-success: #5CB85C;
             --color-text: #2C3E50;
             --color-text-light: #5a6c7d;
-            --color-bg: #F8F9FA;
+            --color-bg: #F0EDE8;
+            --color-bg-cream: #F0EDE8;
+            --color-bg-peach: #F5EDE8;
             --color-white: #FFFFFF;
             --spacing-xs: 0.3rem;
             --spacing-sm: 0.4rem;
@@ -41,8 +43,8 @@
             --spacing-lg: 1rem;
             --spacing-xl: 1.5rem;
             --border-radius: 16px;
-            --shadow: 0 2px 8px rgba(74, 144, 226, 0.1);
-            --shadow-lg: 0 8px 24px rgba(74, 144, 226, 0.15);
+            --shadow: 0 2px 8px rgba(74, 144, 226, 0.08);
+            --shadow-lg: 0 8px 24px rgba(74, 144, 226, 0.12);
         }
 
         html {
@@ -53,7 +55,7 @@
             font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Roboto, 'Helvetica Neue', Arial, sans-serif;
             color: var(--color-text);
             line-height: 1.5;
-            background-color: var(--color-white);
+            background-color: var(--color-bg-cream);
         }
 
         /* ===== TYPOGRAPHY ===== */
@@ -134,7 +136,7 @@
 
         /* ===== HERO SECTION ===== */
         .hero {
-            background: linear-gradient(180deg, #E8F4FD 0%, #FFFFFF 100%);
+            background: linear-gradient(180deg, #E0EEF8 0%, var(--color-bg-cream) 100%);
             padding: var(--spacing-md) 0 var(--spacing-lg);
             position: relative;
             overflow: hidden;
@@ -181,11 +183,11 @@
             width: 44px;
             height: 44px;
             margin: var(--spacing-lg) auto 0;
-            background: rgba(255, 255, 255, 0.95);
+            background: rgba(248, 246, 242, 0.95);
             border-radius: 50%;
             color: var(--color-primary-dark);
             text-decoration: none;
-            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
             animation: scrollBounce 2s ease-in-out infinite;
         }
         .scroll-indicator:hover {
@@ -203,7 +205,7 @@
 
         /* ===== PROBLEM SECTION ===== */
         .problem {
-            background-color: var(--color-white);
+            background-color: var(--color-bg-peach);
         }
 
         .problem-items {
@@ -218,7 +220,7 @@
             align-items: start;
             gap: var(--spacing-sm);
             padding: var(--spacing-sm);
-            background-color: #FFF5F5;
+            background-color: #F8EDE8;
             border-radius: var(--border-radius);
             border-left: 4px solid #FF6B35;
         }
@@ -236,7 +238,7 @@
 
         /* ===== HOW IT WORKS ===== */
         .how-it-works {
-            background-color: var(--color-bg);
+            background-color: var(--color-bg-cream);
         }
 
         .steps {
@@ -247,7 +249,7 @@
         }
 
         .step {
-            background-color: var(--color-white);
+            background-color: #F8F6F2;
             padding: var(--spacing-md);
             border-radius: var(--border-radius);
             box-shadow: var(--shadow);
@@ -278,7 +280,7 @@
 
         /* ===== TRUST SECTION ===== */
         .trust {
-            background-color: var(--color-white);
+            background-color: #E8E6E2;
         }
 
         .trust-items {
@@ -376,8 +378,8 @@
             right: 0;
             z-index: 999;
             padding: var(--spacing-md);
-            background-color: var(--color-white);
-            box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.1);
+            background-color: var(--color-bg-cream);
+            box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.08);
             opacity: 0;
             transform: translateY(100%);
             transition: all 0.3s ease;
@@ -394,7 +396,7 @@
 
         /* ===== FOOTER ===== */
         .footer {
-            background-color: var(--color-bg);
+            background-color: #E8E6E2;
             padding: var(--spacing-lg) 0;
             text-align: center;
         }
